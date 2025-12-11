@@ -71,7 +71,7 @@ const Portfolio = () => {
   const certificates = [
     {
       title: "Dean's Award",
-      image: 'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=400&h=300&fit=crop',
+      image: '/d.jpeg',
       description: "Awarded the Dean's Award for outstanding academic performance and excellence in leadership, demonstrating dedication, discipline, and consistent high achievement."
     },
     {
